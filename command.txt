@@ -1,0 +1,11 @@
+# 1, one time for each project to start git
+git init
+
+# 2, every time to add something
+git add .
+
+# 3,
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/mredul1710/My-First-Repository.git
+git push -u origin main
